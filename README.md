@@ -155,42 +155,42 @@ Only the 3 rows that differ between these 4 products; the other 9 are the same f
 
 ### CH32V006 product comparison
 
-CH32V006F8U6, CH32V006K8U6 is not in the datasheet's comparison table, so it has no column here; every value it does have is in `index/products.csv`.
+CH32V006F8U6, CH32V006K8U6 are not in the datasheet's comparison table; their columns are copied from the part that differs only in the temperature-grade digit (`rule:pn-temp-grade-sibling`, see `catalog/README.md`).
 
-Only the 10 rows that differ between these 7 products; the other 5 are the same for all of them.
+Only the 10 rows that differ between these 9 products; the other 5 are the same for all of them.
 
-| | [CH32V006&#8203;D8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006D8U7)&#8203;(QFN12) | [CH32V006&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R6)&#8203;(QSOP24) | [CH32V006&#8203;E8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R7)&#8203;(QSOP24) | [CH32V006&#8203;F4U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F4U6)&#8203;(QFN20) | [CH32V006&#8203;F8P7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8P7)&#8203;(TSSOP20) | [CH32V006&#8203;F8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8U7)&#8203;(QFN20) | [CH32V006&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006K8U7)&#8203;(QFN32) |
-|---|---|---|---|---|---|---|---|
-| **Flash** | 62K | 62K | 62K | 16K | 62K | 62K | 62K |
-| **SRAM** | 8K | 8K | 8K | 4K | 8K | 8K | 8K |
-| **GPIO** | 11 | 22 | 22 | 18 | 18 | 18 | 31 |
-| **Temperature** | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C | -40..105C | -40..105C |
-| ADC | 4+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 |
-| Capacitive touchkey | 4 | 8 | 8 | 8 | 8 | 8 | 8 |
-| OPA | 1 | 1 | 1 | - | 1 | 1 | 1 |
-| Serial port | 2 | 2 | 2 | 1 | 2 | 2 | 2 |
-| OPA polling | 3 | 3 | 3 | - | 3 | 3 | 3 |
-| SPI | - | 1 | 1 | 1 | 1 | 1 | 1 |
+| | [CH32V006&#8203;D8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006D8U7)&#8203;(QFN12) | [CH32V006&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R6)&#8203;(QSOP24) | [CH32V006&#8203;E8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R7)&#8203;(QSOP24) | [CH32V006&#8203;F4U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F4U6)&#8203;(QFN20) | [CH32V006&#8203;F8P7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8P7)&#8203;(TSSOP20) | [CH32V006&#8203;F8U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8U6)&#8203;(QFN20) | [CH32V006&#8203;F8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8U7)&#8203;(QFN20) | [CH32V006&#8203;K8U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006K8U6)&#8203;(QFN32) | [CH32V006&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006K8U7)&#8203;(QFN32) |
+|---|---|---|---|---|---|---|---|---|---|
+| **Flash** | 62K | 62K | 62K | 16K | 62K | 62K | 62K | 62K | 62K |
+| **SRAM** | 8K | 8K | 8K | 4K | 8K | 8K | 8K | 8K | 8K |
+| **GPIO** | 11 | 22 | 22 | 18 | 18 | 18 | 18 | 31 | 31 |
+| **Temperature** | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C |
+| ADC | 4+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 |
+| Capacitive touchkey | 4 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+| OPA | 1 | 1 | 1 | - | 1 | 1 | 1 | 1 | 1 |
+| Serial port | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 |
+| OPA polling | 3 | 3 | 3 | - | 3 | 3 | 3 | 3 | 3 |
+| SPI | - | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 
 <details><summary>All 15 rows</summary>
 
-| | [CH32V006&#8203;D8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006D8U7)&#8203;(QFN12) | [CH32V006&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R6)&#8203;(QSOP24) | [CH32V006&#8203;E8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R7)&#8203;(QSOP24) | [CH32V006&#8203;F4U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F4U6)&#8203;(QFN20) | [CH32V006&#8203;F8P7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8P7)&#8203;(TSSOP20) | [CH32V006&#8203;F8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8U7)&#8203;(QFN20) | [CH32V006&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006K8U7)&#8203;(QFN32) |
-|---|---|---|---|---|---|---|---|
-| **Flash** | 62K | 62K | 62K | 16K | 62K | 62K | 62K |
-| **SRAM** | 8K | 8K | 8K | 4K | 8K | 8K | 8K |
-| **GPIO** | 11 | 22 | 22 | 18 | 18 | 18 | 31 |
-| **Temperature** | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C | -40..105C | -40..105C |
-| ADTM | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| GPTM | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| Streamlined timer | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| Watchdog | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| ADC | 4+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 |
-| Capacitive touchkey | 4 | 8 | 8 | 8 | 8 | 8 | 8 |
-| OPA | 1 | 1 | 1 | - | 1 | 1 | 1 |
-| Serial port | 2 | 2 | 2 | 1 | 2 | 2 | 2 |
-| OPA polling | 3 | 3 | 3 | - | 3 | 3 | 3 |
-| I2C | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| SPI | - | 1 | 1 | 1 | 1 | 1 | 1 |
+| | [CH32V006&#8203;D8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006D8U7)&#8203;(QFN12) | [CH32V006&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R6)&#8203;(QSOP24) | [CH32V006&#8203;E8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006E8R7)&#8203;(QSOP24) | [CH32V006&#8203;F4U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F4U6)&#8203;(QFN20) | [CH32V006&#8203;F8P7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8P7)&#8203;(TSSOP20) | [CH32V006&#8203;F8U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8U6)&#8203;(QFN20) | [CH32V006&#8203;F8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006F8U7)&#8203;(QFN20) | [CH32V006&#8203;K8U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006K8U6)&#8203;(QFN32) | [CH32V006&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V006K8U7)&#8203;(QFN32) |
+|---|---|---|---|---|---|---|---|---|---|
+| **Flash** | 62K | 62K | 62K | 16K | 62K | 62K | 62K | 62K | 62K |
+| **SRAM** | 8K | 8K | 8K | 4K | 8K | 8K | 8K | 8K | 8K |
+| **GPIO** | 11 | 22 | 22 | 18 | 18 | 18 | 18 | 31 | 31 |
+| **Temperature** | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C | -40..85C | -40..105C |
+| ADTM | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| GPTM | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Streamlined timer | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Watchdog | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| ADC | 4+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 | 8+2 |
+| Capacitive touchkey | 4 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+| OPA | 1 | 1 | 1 | - | 1 | 1 | 1 | 1 | 1 |
+| Serial port | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 |
+| OPA polling | 3 | 3 | 3 | - | 3 | 3 | 3 | 3 | 3 |
+| I2C | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| SPI | - | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 
 </details>
 
