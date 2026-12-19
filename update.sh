@@ -182,18 +182,43 @@ mkdir -p datasheet_en datasheet_zh
 
 # Emit one "<language> <file_id> <name>" line per document assigned to this mirror.
 # 担当文書を1行1件で書き出す。
+#
+# **An EVT archive gets one line, not one per language.** ./EVT holds a single
+# tree, and each archive replaces it whole. With both languages fetched in turn,
+# the tree was whichever download happened to succeed last: on 2026-12-18 the
+# Chinese CH32H417EVT.ZIP (1.81) timed out, the English one (1.3, a year older)
+# had already replaced ./EVT, and the mirror committed the old tree -- 2,391
+# files deleted, the example list dated 2025.10 instead of 2026.11. So pick the
+# newer version the catalogue states (Chinese on a tie, as the Chinese site
+# usually leads), fetch only that, and leave ./EVT untouched when it fails.
+# EVT は ./EVT 1つを丸ごと置き換えるので、言語ごとに順に取ると「最後に成功した
+# 方」が残る。2026-12-18 に H417 の中国語版(1.81)が時間切れになり、先に展開した
+# 英語版(1.3、1年古い)が commit された。カタログの版が新しい方だけを取る
+# （同じ版なら中国語版）。取れなければ ./EVT は触らない。
 plan() {
   REPOSITORY="$REPOSITORY" python3 - "$CATALOGUE_CACHE" <<'PYEOF'
 import json, os, sys
+
+def version_key(lang, src):
+    # WCH numbers versions as decimals (1.8 -> 1.81 -> 1.9). An unreadable one
+    # ranks lowest; the language breaks ties, zh first.
+    try:
+        number = float(src.get("version") or "")
+    except ValueError:
+        number = float("-inf")
+    return (number, lang == "zh")
 
 catalogue = json.load(open(sys.argv[1], encoding="utf-8"))
 mine = os.environ["REPOSITORY"]
 for doc in catalogue["documents"]:
     if doc.get("status") != "assigned" or mine not in doc.get("repositories", []):
         continue
-    for lang, src in sorted(doc.get("sources", {}).items()):
-        if src.get("file_id") is not None:
-            print(lang, src["file_id"], doc["name"])
+    sources = [(lang, src) for lang, src in sorted(doc.get("sources", {}).items())
+               if src.get("file_id") is not None]
+    if doc["name"].lower().endswith(".zip") and sources:
+        sources = [max(sources, key=lambda item: version_key(*item))]
+    for lang, src in sources:
+        print(lang, src["file_id"], doc["name"])
 PYEOF
 }
 
@@ -204,10 +229,12 @@ if [ -z "$PLAN" ]; then
 fi
 echo "${REPOSITORY}: $(printf '%s\n' "$PLAN" | wc -l) document(s) to fetch"
 
-# An EVT archive is fetched at the top level and replaces ./EVT; PDFs go to the
+# An EVT archive (one language only, chosen by plan()) is fetched at the top level
+# and replaces ./EVT only once it has downloaded and tested whole; PDFs go to the
 # directory of their language. Only the Chinese site publishes some documents, and
-# the two languages can be at different versions, so each is fetched on its own.
-# EVTは直下で取得して ./EVT を置き換える。PDFは言語別ディレクトリへ。
+# the two languages can be at different versions, so each PDF is fetched on its own.
+# EVTは直下で取得し、完全に取れたときだけ ./EVT を置き換える（言語は plan() が
+# 1つ選ぶ）。PDFは言語別ディレクトリへ。
 while read -r lang id name; do
   [ -n "$name" ] || continue
   case "$lang" in
