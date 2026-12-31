@@ -36,7 +36,7 @@ Flash and SRAM list every value the series has; more than one means it varies by
 
 | Series | Core | ISA | Flash | SRAM | Main clock | VDD | Packages | Products | Official |
 |---|---|---|---|---|---|---|---|---|---|
-| **CH32M007** | QingKe V2C | RV32EmC | 62K | 8K | 48 MHz | 2.0-5.5V | QFN26C3,QFN32,QSOP24,QSOP28 | 4 | [en](https://www.wch-ic.com/products/CH32M007.html) / [zh](https://www.wch.cn/products/CH32M007.html) |
+| **CH32M007** | QingKe V2C | RV32EmC | 62K | 8K | 48 MHz | 2.0-5.5V | QFN26C3,QFN32,QSOP24,QSOP28 | 5 | [en](https://www.wch-ic.com/products/CH32M007.html) / [zh](https://www.wch.cn/products/CH32M007.html) |
 | **CH32V002** | QingKe V2C | RV32EmC | 16K | 4K | 48 MHz | 2.0-5.5V | QFN12,QFN20,SOP16,SOP8,TSSOP20 | 5 | [en](https://www.wch-ic.com/products/CH32V002.html) / [zh](https://www.wch.cn/products/CH32V002.html) |
 | **CH32V004** | QingKe V2C | RV32EmC | 32K | 6K | 48 MHz | 2.7-5.5V | QFN20L,TSSOP20 | 2 | [en](https://www.wch-ic.com/products/CH32V004.html) / [zh](https://www.wch.cn/products/CH32V004.html) |
 | **CH32V005** | QingKe V2C | RV32EmC | 32K | 6K | 48 MHz | 2.0-5.5V | QFN12,QFN20,QSOP24,TSSOP20 | 4 | [en](https://www.wch-ic.com/products/CH32V005.html) / [zh](https://www.wch.cn/products/CH32V005.html) |
@@ -47,37 +47,38 @@ Flash and SRAM list every value the series has; more than one means it varies by
 
 ### CH32M007 product comparison
 
-Only the 4 rows that differ between these 4 products; the other 14 are the same for all of them.
+Only the 4 rows that differ between these 5 products; the other 15 are the same for all of them.
 
-| | [CH32M007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8R6)&#8203;(QSOP24) | [CH32M007&#8203;E8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8U7)&#8203;(QFN26C3) | [CH32M007&#8203;G8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R6)&#8203;(QSOP28) | [CH32M007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007K8U7)&#8203;(QFN32) |
-|---|---|---|---|---|
-| **GPIO** | 15 | 16 | 12 | 17 |
-| **Temperature** | -40..85C | -40..105C | -40..85C | -40..105C |
-| Three-phase pre-drive Voltage | 24V | 24V | 48V | 48V |
-| Structure | P+N | P+N | N+N | N+N |
+| | [CH32M007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8R6)&#8203;(QSOP24) | [CH32M007&#8203;E8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8U7)&#8203;(QFN26C3) | [CH32M007&#8203;G8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R6)&#8203;(QSOP28) | [CH32M007&#8203;G8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R7)&#8203;(QSOP28) | [CH32M007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007K8U7)&#8203;(QFN32) |
+|---|---|---|---|---|---|
+| **GPIO** | 15 | 16 | 12 | 12 | 17 |
+| **Temperature** | -40..85C | -40..105C | -40..85C | -40..105C | -40..105C |
+| Three-phase pre-drive Voltage | 24V | 24V | 48V | 48V | 48V |
+| Structure | P+N | P+N | N+N | N+N | N+N |
 
-<details><summary>All 18 rows</summary>
+<details><summary>All 19 rows</summary>
 
-| | [CH32M007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8R6)&#8203;(QSOP24) | [CH32M007&#8203;E8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8U7)&#8203;(QFN26C3) | [CH32M007&#8203;G8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R6)&#8203;(QSOP28) | [CH32M007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007K8U7)&#8203;(QFN32) |
-|---|---|---|---|---|
-| **Flash** | 62K | 62K | 62K | 62K |
-| **SRAM** | 8K | 8K | 8K | 8K |
-| **GPIO** | 15 | 16 | 12 | 17 |
-| **Temperature** | -40..85C | -40..105C | -40..85C | -40..105C |
-| ADTM | 1 | 1 | 1 | 1 |
-| GPTM | 1 | 1 | 1 | 1 |
-| Streamlined timer | 1 | 1 | 1 | 1 |
-| Watchdog | 2 | 2 | 2 | 2 |
-| Three-phase pre-drive Voltage | 24V | 24V | 48V | 48V |
-| Structure | P+N | P+N | N+N | N+N |
-| ADC | 7+2 | 7+2 | 7+2 | 7+2 |
-| Touch-key button | 7 | 7 | 7 | 7 |
-| OPA | 1 | 1 | 1 | 1 |
-| OPA Polling | 3 | 3 | 3 | 3 |
-| CMP | 2 | 2 | 2 | 2 |
-| Serial port | 2 | 2 | 2 | 2 |
-| I2C | 1 | 1 | 1 | 1 |
-| SPI | 1 | 1 | 1 | 1 |
+| | [CH32M007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8R6)&#8203;(QSOP24) | [CH32M007&#8203;E8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8U7)&#8203;(QFN26C3) | [CH32M007&#8203;G8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R6)&#8203;(QSOP28) | [CH32M007&#8203;G8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R7)&#8203;(QSOP28) | [CH32M007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007K8U7)&#8203;(QFN32) |
+|---|---|---|---|---|---|
+| **Flash** | 62K | 62K | 62K | 62K | 62K |
+| **SRAM** | 8K | 8K | 8K | 8K | 8K |
+| **GPIO** | 15 | 16 | 12 | 12 | 17 |
+| **Temperature** | -40..85C | -40..105C | -40..85C | -40..105C | -40..105C |
+| ADTM | 1 | 1 | 1 | 1 | 1 |
+| GPTM | 1 | 1 | 1 | 1 | 1 |
+| Streamlined timer | 1 | 1 | 1 | 1 | 1 |
+| Watchdog | 2 | 2 | 2 | 2 | 2 |
+| Three-phase pre-drive Voltage | 24V | 24V | 48V | 48V | 48V |
+| Structure | P+N | P+N | N+N | N+N | N+N |
+| ADC | 7+2 | 7+2 | 7+2 | 7+2 | 7+2 |
+| Touch-key button | 7 | 7 | 7 | 7 | 7 |
+| OPA | 1 | 1 | 1 | 1 | 1 |
+| OPA Polling | 3 | 3 | 3 | 3 | 3 |
+| CMP | 2 | 2 | 2 | 2 | 2 |
+| Serial port | 2 | 2 | 2 | 2 | 2 |
+| I2C | 1 | 1 | 1 | 1 | 1 |
+| SPI | 1 | 1 | 1 | 1 | 1 |
+| BOOT+Code area | 65K | 65K | 65K | 65K | 65K |
 
 </details>
 
@@ -196,14 +197,14 @@ Only the 10 rows that differ between these 9 products; the other 5 are the same 
 
 ### CH32V007 product comparison
 
-Only the 2 rows that differ between these 4 products; the other 14 are the same for all of them.
+Only the 2 rows that differ between these 4 products; the other 15 are the same for all of them.
 
 | | [CH32V007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007E8R6)&#8203;(QSOP24) | [CH32V007&#8203;E8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007E8R7)&#8203;(QSOP24) | [CH32V007&#8203;K8U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007K8U6)&#8203;(QFN32) | [CH32V007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007K8U7)&#8203;(QFN32) |
 |---|---|---|---|---|
 | **GPIO** | 22 | 22 | 31 | 31 |
 | **Temperature** | -40..85C | -40..105C | -40..85C | -40..105C |
 
-<details><summary>All 16 rows</summary>
+<details><summary>All 17 rows</summary>
 
 | | [CH32V007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007E8R6)&#8203;(QSOP24) | [CH32V007&#8203;E8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007E8R7)&#8203;(QSOP24) | [CH32V007&#8203;K8U6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007K8U6)&#8203;(QFN32) | [CH32V007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32V007K8U7)&#8203;(QFN32) |
 |---|---|---|---|---|
@@ -223,6 +224,7 @@ Only the 2 rows that differ between these 4 products; the other 14 are the same 
 | Serial port | 2 | 2 | 2 | 2 |
 | I2C | 1 | 1 | 1 | 1 |
 | SPI | 1 | 1 | 1 | 1 |
+| BOOT+Code area | 65K | 65K | 65K | 65K |
 
 </details>
 
@@ -328,7 +330,7 @@ Pinout drawings are in the datasheet (chapter *Pinouts*); each link opens at the
 |---|---|---|---|
 | QSOP24 | CH32M007E8R6 | [en](https://ch32-riscv-ug.github.io/CH32V006/datasheet_en/CH32V007DS0.PDF#page=20) / [zh](https://ch32-riscv-ug.github.io/CH32V006/datasheet_zh/CH32V007DS0.PDF#page=16) | [drawing](https://raw.githubusercontent.com/ch32-riscv-ug/WCH-common/main/image/package_QSOP24.png) |
 | QFN26C3 | CH32M007E8U7 | [en](https://ch32-riscv-ug.github.io/CH32V006/datasheet_en/CH32V007DS0.PDF#page=20) / [zh](https://ch32-riscv-ug.github.io/CH32V006/datasheet_zh/CH32V007DS0.PDF#page=16) | [drawing](https://raw.githubusercontent.com/ch32-riscv-ug/WCH-common/main/image/package_QFN26C3.png) |
-| QSOP28 | CH32M007G8R6 | [en](https://ch32-riscv-ug.github.io/CH32V006/datasheet_en/CH32V007DS0.PDF#page=19) / [zh](https://ch32-riscv-ug.github.io/CH32V006/datasheet_zh/CH32V007DS0.PDF#page=15) | [drawing](https://raw.githubusercontent.com/ch32-riscv-ug/WCH-common/main/image/package_QSOP28.png) |
+| QSOP28 | CH32M007G8R6, CH32M007G8R7 | [en](https://ch32-riscv-ug.github.io/CH32V006/datasheet_en/CH32V007DS0.PDF#page=19) / [zh](https://ch32-riscv-ug.github.io/CH32V006/datasheet_zh/CH32V007DS0.PDF#page=15) | [drawing](https://raw.githubusercontent.com/ch32-riscv-ug/WCH-common/main/image/package_QSOP28.png) |
 | QFN32 | CH32M007K8U7 | [en](https://ch32-riscv-ug.github.io/CH32V006/datasheet_en/CH32V007DS0.PDF#page=19) / [zh](https://ch32-riscv-ug.github.io/CH32V006/datasheet_zh/CH32V007DS0.PDF#page=15) | [drawing](https://raw.githubusercontent.com/ch32-riscv-ug/WCH-common/main/image/package_QFN32.png) |
 | SOP16 | CH32V002A4M6 | [en](https://ch32-riscv-ug.github.io/CH32V006/datasheet_en/CH32V002DS0.PDF#page=14) / [zh](https://ch32-riscv-ug.github.io/CH32V006/datasheet_zh/CH32V002DS0.PDF#page=11) | [drawing](https://raw.githubusercontent.com/ch32-riscv-ug/WCH-common/main/image/package_SOP16.png) |
 | QFN12 | CH32V002D4U6, CH32V005D6U6, CH32V006D8U7 | [en](https://ch32-riscv-ug.github.io/CH32V006/datasheet_en/CH32V002DS0.PDF#page=14) / [zh](https://ch32-riscv-ug.github.io/CH32V006/datasheet_zh/CH32V002DS0.PDF#page=11) | [drawing](https://raw.githubusercontent.com/ch32-riscv-ug/WCH-common/main/image/package_QFN12.png) |
@@ -348,44 +350,44 @@ Pinout drawings are in the datasheet (chapter *Pinouts*); each link opens at the
 
 Pin functions (filterable): [ALL](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007) [ADC](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007&features=ADC) [I2C](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007&features=I2C) [SPI](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007&features=SPI) [SYS](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007&features=SYS) [TIM](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007&features=TIM) [UART](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007&features=UART) [USB](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007&features=USB)
 
-<details><summary><b>CH32M007 pin map</b> (34 pads x 4 products)</summary>
+<details><summary><b>CH32M007 pin map</b> (34 pads x 5 products)</summary>
 
-| Pin name | Type | [CH32M007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8R6)&#8203;(QSOP24) | [CH32M007&#8203;E8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8U7)&#8203;(QFN26C3) | [CH32M007&#8203;G8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R6)&#8203;(QSOP28) | [CH32M007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007K8U7)&#8203;(QFN32) | Notes |
-|---|---|---|---|---|---|---|
-| PA1 | I/O/A | 24 | 26 | 24 | 26 |  |
-| PA4 | I/O/A | 8 | 11 | 28 | 4 |  |
-| PA5 | I/O/A | 9 | 12 | - | 5 |  |
-| PB3 | I/O/A | 19 | 22 | 22 | 21 | SWCLK, UART RX (USART2) |
-| PC0 | I/O/A | - | 23 | - | 23 |  |
-| PC1 | I/O | 20 | 24 | - | 24 |  |
-| PC2 | I/O/A | 21 | 25 | 23 | 25 |  |
-| PC4 | I/O/A | 22 | 1 | 26 | 29 |  |
-| PC5 | I/O/A | 23 | 2 | 27 | 27 |  |
-| PC7 | I/O | - | - | - | 28 |  |
-| PD1 | I/O/A | 1 | 5 | 23 | 22 | SWDIO |
-| PD2 | I/O/A | 2 | 4 | 2 | 30 |  |
-| PD3 | I/O/A | 3 | 6 | 3 | 31 |  |
-| PD4 | I/O/A | 4 | 7 | 4 | 32 |  |
-| PD5 | I/O/A | 5 | 8 | 5 | 1 | UART TX (USART1) |
-| PD6 | I/O/A | 6 | 9 | 6 | 2 | UART RX (USART1) |
-| PD7 | I/O/A | 7 | 10 | 1 | 3 |  |
-| HO1 (PA3) | O | 13 | 16 | 15 | 14 |  |
-| HO2 (PB0) | O | 15 | 18 | 18 | 17 |  |
-| HO3 (PB1) | O | 17 | 20 | 21 | 20 |  |
-| LO1 (PA0) | O | 14 | 17 | 10 | 9 |  |
-| LO2 (PA2) | O | 16 | 19 | 11 | 10 |  |
-| LO3 (PD0) | O | 18 | 21 | 12 | 11 |  |
-| VB1 | P | - | - | 14 | 13 |  |
-| VB2 | P | - | - | 17 | 16 |  |
-| VB3 | P | - | - | 20 | 19 |  |
-| VCC12V | P | - | - | 9 | 8 |  |
-| VDD | P | 10 | 13 | 7 | 6 |  |
-| VHREG | P | - | 14 | - | - |  |
-| VHV | P | 12 | 15 | 8 | 7 |  |
-| VS1 | P | - | - | 13 | 12 |  |
-| VS2 | P | - | - | 16 | 15 |  |
-| VS3 | P | - | - | 19 | 18 |  |
-| VSS | P | 11 | 3/EP | 25 | EP |  |
+| Pin name | Type | [CH32M007&#8203;E8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8R6)&#8203;(QSOP24) | [CH32M007&#8203;E8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007E8U7)&#8203;(QFN26C3) | [CH32M007&#8203;G8R6](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R6)&#8203;(QSOP28) | [CH32M007&#8203;G8R7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007G8R7)&#8203;(QSOP28) | [CH32M007&#8203;K8U7](https://ch32-riscv-ug.github.io/ch32-device-data/pins.html?chip=CH32M007K8U7)&#8203;(QFN32) | Notes |
+|---|---|---|---|---|---|---|---|
+| PA1 | I/O/A | 24 | 26 | 24 | 24 | 26 |  |
+| PA4 | I/O/A | 8 | 11 | 28 | 28 | 4 |  |
+| PA5 | I/O/A | 9 | 12 | - | - | 5 |  |
+| PB3 | I/O/A | 19 | 22 | 22 | 22 | 21 | SWCLK, UART RX (USART2) |
+| PC0 | I/O/A | - | 23 | - | - | 23 |  |
+| PC1 | I/O | 20 | 24 | - | - | 24 |  |
+| PC2 | I/O/A | 21 | 25 | 23 | 23 | 25 |  |
+| PC4 | I/O/A | 22 | 1 | 26 | 26 | 29 |  |
+| PC5 | I/O/A | 23 | 2 | 27 | 27 | 27 |  |
+| PC7 | I/O | - | - | - | - | 28 |  |
+| PD1 | I/O/A | 1 | 5 | 23 | 23 | 22 | SWDIO |
+| PD2 | I/O/A | 2 | 4 | 2 | 2 | 30 |  |
+| PD3 | I/O/A | 3 | 6 | 3 | 3 | 31 |  |
+| PD4 | I/O/A | 4 | 7 | 4 | 4 | 32 |  |
+| PD5 | I/O/A | 5 | 8 | 5 | 5 | 1 | UART TX (USART1) |
+| PD6 | I/O/A | 6 | 9 | 6 | 6 | 2 | UART RX (USART1) |
+| PD7 | I/O/A | 7 | 10 | 1 | 1 | 3 |  |
+| HO1 (PA3) | O | 13 | 16 | 15 | 15 | 14 |  |
+| HO2 (PB0) | O | 15 | 18 | 18 | 18 | 17 |  |
+| HO3 (PB1) | O | 17 | 20 | 21 | 21 | 20 |  |
+| LO1 (PA0) | O | 14 | 17 | 10 | 10 | 9 |  |
+| LO2 (PA2) | O | 16 | 19 | 11 | 11 | 10 |  |
+| LO3 (PD0) | O | 18 | 21 | 12 | 12 | 11 |  |
+| VB1 | P | - | - | 14 | 14 | 13 |  |
+| VB2 | P | - | - | 17 | 17 | 16 |  |
+| VB3 | P | - | - | 20 | 20 | 19 |  |
+| VCC12V | P | - | - | 9 | 9 | 8 |  |
+| VDD | P | 10 | 13 | 7 | 7 | 6 |  |
+| VHREG | P | - | 14 | - | - | - |  |
+| VHV | P | 12 | 15 | 8 | 8 | 7 |  |
+| VS1 | P | - | - | 13 | 13 | 12 |  |
+| VS2 | P | - | - | 16 | 16 | 15 |  |
+| VS3 | P | - | - | 19 | 19 | 18 |  |
+| VSS | P | 11 | 3/EP | 25 | 25 | EP |  |
 
 </details>
 
